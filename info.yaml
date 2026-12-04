@@ -3,7 +3,7 @@ project:
   title:        "tt_um_UART8250"
   author:       "JBrandonMJ"
   discord:      ""
-  description:  "UART 8250 RTL"
+  description:  "UART 8250 RTL No FIFO"
   language:     "Verilog"
   clock_hz:     50000000
 
